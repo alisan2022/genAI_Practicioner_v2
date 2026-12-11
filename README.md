@@ -4,7 +4,6 @@ GenAI Practitioner v2 is a clean rebuild of the Bournemouth health-triage protot
 
 ## Things Reconsidered in Version 2
 
-The original project already is strong:
 
 - a Python microservices backend
 - Bournemouth-specific facility recommendations
